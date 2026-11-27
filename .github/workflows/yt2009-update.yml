@@ -65,6 +65,9 @@ jobs:
         with:
           submodules: true
 
+      - name: Add .git to .dockerignore
+        run: echo ".git" > yt2009/.dockerignore
+
       - name: Log in to the Container registry
         uses: docker/login-action@v3
         with:
