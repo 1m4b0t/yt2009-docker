@@ -3,6 +3,14 @@
 
 ---
 
+as of nov 27th 2026 the package compiles again so it isn't stuck on 1.32 anymore
+
+so everybody say "ty claude"
+
+<img width="385" height="122" alt="image" src="https://github.com/user-attachments/assets/74e241d7-b84b-4670-9bed-73dbea54bf83" />
+
+---
+
 ## how to use
 you can just download [docker-compose.yml](https://github.com/1m4b0t/yt2009-docker/blob/main/docker-compose.yml) to an empty folder, create a folder named `data` on the same folder and then run `docker compose up -d` to have a yt2009 instance on port 8080 but you can also customize some settings for it in the environment variables, here are some examples:
 - `YT2009_ENV` sets the mode of the instance, `dev` (the default) just runs it without any protection and `prod` runs it with a token system that by default generates some random tokens which you can access at the `data/config.json` file on the same folder as the docker compose file
